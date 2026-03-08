@@ -1,0 +1,17 @@
+[
+  {
+    "Year": "Year between 2001-2020 in Ireland",
+    "data_type": "integer",
+    "meaning": "The unique Year for each observation."
+  },
+  {
+    "Primary Enrollment": "Number of students enrolled",
+    "data_type": "integer",
+    "meaning": "The count of students enrolled for the year relative to the line."
+  }
+{
+    "GDP": "Gross Domestic Product in Ireland",
+    "data_type": "Integer",
+    "meaning": "The reported gross domestic product in Ireland for the year relative to the line."
+  }
+]
